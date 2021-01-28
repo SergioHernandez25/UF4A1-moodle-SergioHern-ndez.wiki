@@ -20,9 +20,37 @@ Primero de todo vamos a la pagina oficial del moodle y descargamos la ultima ver
 
 Una vez descargado se nos guardara un winrar en este caso en la carpeta de descargas.
 
+![Winrar](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/moodle%203.10.1.PNG)
+
+Y este winrar lo extraeremos en la carpeta donde tenemos instalado el xampp y dentro de ella en la carpeta htdocs.
+
+![htdocs](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/poner%20el%20moodle%20en%20el%20htdocs.PNG)
 
 
+Ahora iniciamos el xampp en modo administrador e iniciamos también los dos procesos necesarios para poder seguir con la instalación del moodle.
 
+![xampp](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/xampp.PNG)
+
+Ahora ponemos la ruta de localhost en nuestro navegador y vamos al apartado de phpmyadmin y en base de datos creamos una nueva que en este caso la llamaremos igual que nuestra carpeta del proyecto que se llama moodle.
+
+![Phpadmin](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/moodle_bd.PNG)
+
+Ahora abrimos una nueva pestaña en el navegador y ponemos la ruta que es el nombre de la carpeta y empezamos con la configuración de la instalación y escogemos el idioma que queremos la instalación:
+
+
+![1](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación1.PNG) 
+
+Después de darle a siguiente dejamos la ruta donde se va a guardar los datos y el proyecto:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación2.PNG)
+
+Ahora nos dice que tipo de base de datos queremos usar y yo lo deje por defecto pero luego sale un error que lo solucionaremos más adelante y le damos a siguiente:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación3.PNG)
+
+En la siguiente captura nos pide el ajuste de base datos que únicamente añadimos el nombre del usuario de root y con la contraseña en blanco de la página dejamos todo por defecto:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación4.PNG)
 
 
 
