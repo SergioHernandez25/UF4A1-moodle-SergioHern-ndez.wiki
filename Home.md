@@ -52,11 +52,50 @@ En la siguiente captura nos pide el ajuste de base datos que únicamente añadim
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación4.PNG)
 
+Ahora aceptamos los términos de uso y continuamos con la instalación:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación5.PNG)
+
+Nos sale dos errores:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación6.PNG)
+
+Vamos a la configuración php.ini localizada en el xampp/php:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación7a.PNG)
+
+Abrimos el documento y añadimos la siguiente linea y le quitamos el comentario:
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación7.PNG)
+
+Bajamos hasta el int.default_locate: y añadimos lo que veremos en la siguiente captura.
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación8.PNG)
+
+Por ultimo buscamos en el mismo documento la linea extension=itl y tambien la des-comentamos.
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación9.PNG)
+ 
+Una vez realizado todos estos cambios podemos seguir con la instalacion por que solucionamos los errores en rojo.
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación10.PNG)
+
+Nos llevara a esta siguiente paso de la instalación que tarda un rato en cargar e instalar todo los servicios y empezar a rellenar la base de datos
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación11.PNG)
+
+Veremos que nos saldrán las siguientes lineas con este mensaje que se instalado con éxito: 
+
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación12.PNG)
+
+Una vez acabada toda la instalación nos redirigirá a la pagina de administración para rellenar con nuestros datos personales y configurar la cuenta.
 
 
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación13.PNG)
 
+Y por ultimo nos llevara al entorno de moodle y estaría completado el proceso de instalación.
 
-
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación14.PNG) 
 
  
  
