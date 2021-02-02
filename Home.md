@@ -2,11 +2,11 @@
 
 Requisitos previos para la instalación de moodle.
 
-Antes de todo los programas necesarios, que podéis verlo en mi anterior wiki, que hice sobre el xampp y el wordpress local en el siguiente enlace: 
+Antes de todo los programas necesarios, que podéis verlo en mi anterior wiki, que hice sobre el XAMPP y el wordpress local en el siguiente enlace: 
 
 https://github.com/SergioHernandez25/UF3A4-wordpress/wiki
 
-En este caso necesitaremos también tener instalado el xampp y que nuestra maquina cumpla con los siguiente requisitos.
+En este caso necesitaremos también tener instalado el XAMPP y que nuestra maquina cumpla con los siguiente requisitos.
 
 > 1. Espacio en el disco duro mínimo de 200 MB y una vez instalado como y tamaño máximo ocupara aproximadamente 5 Gb.
 > 1. Para el procesador 1 Ghz mínimos y 2 Ghz de recomendado de doble núcleo o más.
@@ -72,11 +72,11 @@ Bajamos hasta el int.default_locate: y añadimos lo que veremos en la siguiente 
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación8.PNG)
 
-Por ultimo buscamos en el mismo documento la linea extension=itl y tambien la des-comentamos.
+Por ultimo buscamos en el mismo documento la línea extension=itl y también la des-comentamos.
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación9.PNG)
  
-Una vez realizado todos estos cambios podemos seguir con la instalacion por que solucionamos los errores en rojo.
+Una vez realizado todos estos cambios podemos seguir con la instalación por que solucionamos los errores en rojo.
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación10.PNG)
 
@@ -84,7 +84,7 @@ Nos llevara a esta siguiente paso de la instalación que tarda un rato en cargar
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación11.PNG)
 
-Veremos que nos saldrán las siguientes lineas con este mensaje que se instalado con éxito: 
+Veremos que nos saldrán las siguientes líneas con este mensaje que se instalado con éxito: 
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación12.PNG)
 
@@ -93,9 +93,9 @@ Una vez acabada toda la instalación nos redirigirá a la pagina de administraci
 
 ![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación13.PNG)
 
-Y por ultimo nos llevara al entorno de moodle y estaría completado el proceso de instalación.
+Y por ultimo nos llevara al entorno de moodle nos dice que pongamos un nombre para la página y ponemos el que nos indicaste en la practica que es el siguiente Moodle SMX MP8, después ponemos el nombre pero en una sola palabra y recortado en este caso MP8 y guardamos. Ya tendríamos listo el moodle para poder interactuar con el y empezar a hacer cambios.
 
-![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/instalación14.PNG) 
+![](https://github.com/SergioHernandez25/UF4A1-moodle-SergioHern-ndez/blob/main/ultimopaso.PNG) 
 
  
  
